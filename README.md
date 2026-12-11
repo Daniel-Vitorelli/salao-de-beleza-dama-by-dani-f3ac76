@@ -1,2 +1,3 @@
-# salao-de-beleza-dama-by-dani-f3ac76
-Salão de Beleza em Aparecida, Santos - site oficial
+# Salão de Beleza Dama By Dani
+
+Site gerado com dados publicos do Google Maps. Layout: Salão de beleza.
